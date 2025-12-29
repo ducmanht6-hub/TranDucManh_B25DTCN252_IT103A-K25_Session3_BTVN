@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <table>
+    <form action="" method="post">
+      <tr>
+        <td>Họ tên:</td>
+        <td><input type="text" name="hoten" required /></td>
+      </tr>
+      <br />
+      <tr>
+        <td>Ngày sinh:</td>
+        <td><input type="date" name="ngaysinh" required /></td>
+      </tr>
+
+      <tr>
+        <td>Giới tính:</td>
+        <td>
+          <input type="radio" name="gender" value="Nam" required />Nam
+          <input type="radio" name="gender" value="Nữ" required />Nữ
+        </td>
+      </tr>
+      <tr>
+        <td>Số căn cước công dân:</td>
+        <td><input type="number" name="cccd" required /></td>
+      </tr>
+      <tr>
+        <td>Ngày cấp:</td>
+        <td><input type="date" name="ngaycap" required /></td>
+      </tr>
+      <tr>
+        <td>Nơi cấp:</td>
+        <td><input type="text" name="noicap" required /></td>
+      </tr>
+      <tr>
+        <td>Số điện thoại:</td>
+        <td><input type="number" name="sdt" required /></td>
+      </tr>
+      <tr>
+        <td>Email:</td>
+        <td><input type="email" name="email" required /></td>
+      </tr>
+      <tr>
+        <td>Địa chỉ thường trú:</td>
+        <td><textarea name="diachi" id=""></textarea></td>
+      </tr>
+      <tr>
+        <td>Địa chỉ tạm trú:</td>
+        <td><textarea name="diachi" id=""></textarea></td>
+      </tr>
+      <tr>
+        <td>Loại căn cước công dân:</td>
+        <td>
+          <input
+            type="radio"
+            name="loaicccd"
+            value="Căn cước công dân mới"
+            required
+          />Căn cước công dân mới
+          <input
+            type="radio"
+            name="loaicccd"
+            value="Căn cước công dân cũ"
+            required
+          />Căn cước công dân cũ
+        </td>
+      </tr>
+      <tr>
+        <td>Dân tộc:</td>
+        <td><input type="text" name="dantoc" required /></td>
+      </tr>
+      <tr>
+        <td>Tôn giáo:</td>
+        <td><input type="text" name="tongiao" required /></td>
+      </tr>
+      <tr>
+        <td>Quốc tịch:</td>
+        <td><input type="text" name="quoctich" value="Việt Nam" required /></td>
+      </tr>
+      <tr>
+        <td>Họ tên cha/mẹ:</td>
+        <td><input type="text" name="hotencha" required /></td>
+      </tr>
+      <tr>
+        <td>Số CMND/CCCD của cha/mẹ:</td>
+        <td><input type="number" name="cccdcha" required /></td>
+      </tr>
+      <tr>
+        <td>Tỉnh/Thành phố:</td>
+        <td>
+          <select name="tinhthanhpho" required>
+            <option value="Chọn Tỉnh/Thành phố">Chọn Tỉnh/Thành phố</option>
+            <option value="Hà Nội">Hà Nội</option>
+            <option value="Hồ Chí Minh">Hồ Chí Minh</option>
+            <option value="Đà Nẵng">Đà Nẵng</option>
+            <option value="Hải Phòng">Hải Phòng</option>
+            <option value="Cần Thơ">Cần Thơ</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2"><input type="submit" value="Gửi thông tin" /></td>
+      </tr>
+    </form>
+  </table>
+</html>

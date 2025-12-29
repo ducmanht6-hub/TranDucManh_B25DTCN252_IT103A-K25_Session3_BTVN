@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <table>
+    <tr>
+      <td>Họ và tên:</td>
+      <td><input type="text" name="fullname" required /></td>
+    </tr>
+    <tr>
+      <td>Ngày sinh:</td>
+      <td><input type="date" name="ngaysinh" required /></td>
+    </tr>
+    <tr>
+      <td>Giới tính:</td>
+      <td>
+        <input type="radio" name="gender" value="male" required /> Nam
+        <input type="radio" name="gender" value="female" required /> Nữ
+      </td>
+    </tr>
+
+    <tr>
+      <td>Số điện thoại:</td>
+      <td><input type="tel" name="sdt" required /></td>
+    </tr>
+    <tr>
+      <td>Email:</td>
+      <td><input type="email" name="email" required /></td>
+    </tr>
+    <tr>
+      <td>Tên công ty:</td>
+      <td><input type="text" name="tencongty" required /></td>
+    </tr>
+    <tr>
+      <td>Vai trò của công ty:</td>
+      <td>
+        <select name="vaitro" required>
+          <option value="giamdoc">Giám đốc điều hành (CEO)</option>
+          <option value="nhanvien">Nhân viên</option>
+          <option value="quanly">Quản lý</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td>Quy mô công ty:</td>
+      <td>
+        <select name="quymo" required>
+          <option value="nhohon10">Doanh nghiệp nhỏ</option>
+          <option value="tu10den50">Doanh nghiệp vừa</option>
+          <option value="tu50den100">Doanh nghiệp lớn</option>
+          <option value="tren100">Doanh nghiệp rất lớn</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td>Ngành nghề công ty:</td>
+      <td><input type="text" /></td>
+    </tr>
+    <tr>
+      <td>Lý do tham gia câu lạc bộ:</td>
+      <td><textarea name="lydo" id=""></textarea></td>
+    </tr>
+    <tr>
+      <td>Kinh nghiệm lãnh đạo:</td>
+      <td><textarea name="kinhnghiem" id=""></textarea></td>
+    </tr>
+    <tr>
+      <td>Mục tiêu khi tham gia câu lạc bộ:</td>
+      <td><textarea name="muctieu" id=""></textarea></td>
+    </tr>
+    <tr>
+      <td>Chương trình sự kiện mong muốn tham gia:</td>
+      <td>
+        <input type="checkbox" name="suKien1" value="Networking" /> Networking
+        <input type="checkbox" name="suKien2" value="Workshops" /> Workshops
+        <input type="checkbox" name="suKien3" value="HoiThao" /> Hội thảo
+      </td>
+    </tr>
+    <tr>
+      <td>Đăng ký nhận bản tin</td>
+      <td><input type="checkbox" name="dangky" /> Có</td>
+    </tr>
+    <tr>
+      <td><button type="submit">Đăng ký hội viên</button></td>
+    </tr>
+  </table>
+</html>

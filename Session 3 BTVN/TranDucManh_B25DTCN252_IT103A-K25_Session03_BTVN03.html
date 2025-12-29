@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Form đăng ký</title>
+  </head>
+  <body>
+    <form>
+      <table>
+        <tr>
+          <td>Họ và tên:</td>
+          <td><input type="text" name="hoten" size="30" /></td>
+        </tr>
+
+        <tr>
+          <td>Email:</td>
+          <td><input type="email" name="email" size="30" /></td>
+        </tr>
+
+        <tr>
+          <td>Ngày sinh:</td>
+          <td><input type="date" name="ngaysinh" size="30" /></td>
+        </tr>
+
+        <tr>
+          <td>Giới tính:</td>
+          <td>
+            <input type="radio" name="gioitinh" value="Nam" /> Nam
+            <input type="radio" name="gioitinh" value="Nu" /> Nữ
+          </td>
+        </tr>
+
+        <tr>
+          <td>Số điện thoại:</td>
+          <td><input type="tel" name="sdt" size="30" /></td>
+        </tr>
+
+        <tr>
+          <td>Chuyên ngành:</td>
+          <td><input type="text" name="chuyennganh" size="30" /></td>
+        </tr>
+
+        <tr>
+          <td>Năm nhập học:</td>
+          <td><input type="number" name="namnhaphoc" size="30" /></td>
+        </tr>
+
+        <tr>
+          <td>Điểm GPA:</td>
+          <td><input type="text" name="gpa" size="30" /></td>
+        </tr>
+
+        <tr>
+          <td>Địa chỉ:</td>
+          <td>
+            <textarea name="diachi" rows="4" cols="32"></textarea>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Lớp học:</td>
+          <td>
+            <select name="lop">
+              <option>Lớp 1</option>
+              <option>Lớp 2</option>
+              <option>Lớp 3</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Ngày đăng ký học:</td>
+          <td><input type="datetime-local" name="ngaydangky" /></td>
+        </tr>
+        <td>
+          <button type="submit">Gửi thông tin</button>
+        </td>
+      </table>
+    </form>
+  </body>
+</html>

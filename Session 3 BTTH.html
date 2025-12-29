@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Đăng ký sinh viên</title>
+  </head>
+  <body>
+    <h1>Đăng ký sinh viên mới</h1>
+
+    <form>
+      <p>
+        Họ và tên:
+        <input type="text" value="Nguyễn Văn An" />
+      </p>
+
+      <p>
+        Ngày sinh đầy đủ:
+        <input type="date" value="2025-03-15" />
+      </p>
+      <p>
+        Tháng và năm nhập học:
+        <input type="month" value="2023-09"/>
+      </p>
+      <p>
+        Thời gian học:
+        <input type="time" value="08:00"/>
+      </p>
+      <p>
+        Giới tính:
+        <input type="radio" name="gender" /> Nam
+        <input type="radio" name="gender" /> Nữ
+        <input type="radio" name="gender" value="other" checked/> Khác
+      </p>
+
+      <p>
+        Email sinh viên:
+        <input type="email" value="sinhvien.university.edu.vn"/>
+      </p>
+
+      <p>
+        Mật khẩu:
+        <input type="password" value="12345678901"/>
+      </p>
+      <p>
+        Mục tiêu học tập:
+        <textarea rows="4" cols="50">Muốn trở thành lập trình viên giỏi và đóng góp cho xã hội</textarea>
+      </p>
+
+      <p>
+        Cơ sở:
+        <select>
+          <option>Hà Nội</option>
+          <option>Hồ Chí Minh</option>
+          <option>Đà Nẵng</option>
+        </select>
+      </p>
+      <p>
+        Ảnh thẻ sinh viên:
+        <input type="file" />
+      </p>
+      <p>
+        Môn học yêu thích:
+        <input type="checkbox" value="math" checked /> Toán học
+        <input type="checkbox" value="programming" checked /> Lập trình
+        <input type="checkbox" /> Tiếng Anh <input type="checkbox" /> Vật lý
+      </p>
+      <p>
+        Tiến độ học tập:
+        <input type="range" min="0" max="100" value="65" />
+      </p>
+      <p>
+        Năm học thứ:
+        <input type="number" min="1" max="5" value="2" />
+      </p>
+      <p>
+        Tìm kiếm khóa học
+        <input type="search" value="Khoa học máy tính" />
+      </p>
+      <p>
+        Màu sắc yêu thích:
+        <input type="color" />
+      </p>
+      <p>
+        <input type="reset" value="Hủy" />
+        <input type="reset" value="Làm lại" />
+        <input type="submit" value="Gửi" />
+      </p>
+    </form>
+  </body>
+</html>
